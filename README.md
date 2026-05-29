@@ -6,7 +6,7 @@ In particular, we study **f-GAN variants** (Jensen–Shannon, Kullback–Leibler
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 - Use of a baseline GAN for comparison
 - Implementation of **f-GAN** with different divergences
@@ -21,7 +21,7 @@ In particular, we study **f-GAN variants** (Jensen–Shannon, Kullback–Leibler
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 .
@@ -47,7 +47,7 @@ In particular, we study **f-GAN variants** (Jensen–Shannon, Kullback–Leibler
 
 ---
 
-## ⚙️ Setup
+## Setup
 
 ### 1. Clone the repository
 ```bash
@@ -76,7 +76,7 @@ On Juliet (MesoNet's cluster), you need to:
 
 ---
 
-## 📦 requirements.txt
+## requirements.txt
 
 Among the good practices of data science, we encourage you to use **conda** or **virtualenv** to create a Python environment.
 
@@ -90,7 +90,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Train baseline GAN
 ```bash
@@ -114,7 +114,7 @@ python evaluate_all.py
 
 ---
 
-## 🧠 DGflow Refinement
+## DGflow Refinement
 
 DGflow improves generated samples by refining latent vectors using discriminator gradients.
 
@@ -130,7 +130,7 @@ Key features:
 
 ---
 
-## 📊 Results
+## Results
 
 - DGflow improves **FID** across JS, KL, and Pearson divergences
 - JS and KL provide more stable gradients and better performance
@@ -143,13 +143,13 @@ See:
 
 ---
 
-## 💾 Checkpoints
+## Checkpoints
 
 Push the **minimal amount of models** in the folder `checkpoints/`.
 
 ---
 
-## 📎 Notes
+##  Notes
 
 - Large batch sizes are recommended for reliable evaluation metrics
 - Results may vary depending on hyperparameters and dataset
@@ -157,14 +157,9 @@ Push the **minimal amount of models** in the folder `checkpoints/`.
 
 ---
 
-## 📚 References
+##  References
 
 - Goodfellow et al., Generative Adversarial Networks, 2014
 - Nowozin et al., f-GAN, 2016
 - Ansari et al., DGflow, 2021
 
----
-
-## 📜 License
-
-This project is released under the [MIT](https://github.com/sepanta007/GAN/blob/master/LICENSE) License.
